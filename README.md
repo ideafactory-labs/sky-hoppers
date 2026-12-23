@@ -7,6 +7,10 @@ Free, original, in your browser on desktop or phone. Nothing to install.
 > **Stage: experiment.** Created by [factory](https://github.com/krmayankk/factory) from
 > [its idea file](https://github.com/krmayankk/factory/blob/main/ideas/sky-hoppers.md). Built by agents behind CI and human approval gates;
 > expect rough edges until the stage changes.
+>
+> **Merge mode: auto.** A pull request here merges by itself once `checks` passes, unless
+> it touches `.github/`, `.factory/` or `CLAUDE.md` — those wait for the owner
+> ([how it works](https://github.com/krmayankk/factory/blob/main/PLAN.md)).
 
 ## What it is
 
